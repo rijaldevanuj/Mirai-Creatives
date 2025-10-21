@@ -8,7 +8,7 @@ import NotFound from "./pages/NotFound";
 import React from "react";
 import HeroSection from "./components/HeroSection";
 import AboutSection from "./components/AboutSection";
-import Footer from "./components/Footer";
+import Footer from "./Components/Footer";
 
 const queryClient = new QueryClient();
 
